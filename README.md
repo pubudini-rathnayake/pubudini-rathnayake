@@ -1,4 +1,4 @@
-# Hi, I'm Dilukshi 👋
+# Hi, I'm Pubudini 👋
 
 🎓 ICT Undergraduate specializing in Artificial Intelligence<br>
 🌱 Currently exploring Machine Learning, NLP, and Full-Stack Development<br>
