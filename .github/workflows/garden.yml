@@ -6,6 +6,9 @@ on:
     - cron: "17 5 * * *"
     - cron: "47 17 * * *"
   workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/garden.yml"
 
 permissions:
   contents: write
