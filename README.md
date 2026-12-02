@@ -40,6 +40,13 @@ Currently focused on:
 
 
 
+## 🐟 My GitHub Koi
+
+<p align="center">
+  <img src="koi/koi.gif" width="256" alt="My Asagi koi, growing with my GitHub activity" />
+</p>
+
+
 ## 🛠️ Tech Stack
 
 ### Languages
