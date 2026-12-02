@@ -47,6 +47,22 @@ Currently focused on:
 </p>
 
 
+## 🌱 My GitHub Garden
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="garden/assets/garden-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="garden/assets/garden-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="garden/assets/garden-year-dark.svg">
+    <img src="garden/assets/garden-year-light.svg" width="100%" alt="My animated GitHub contribution garden, following Sri Lanka's monsoon seasons">
+  </picture>
+</p>
+
+<p align="center">
+  <sub>My coding activity, growing into a garden 🌿 · Art generated with <a href="https://github.com/Shagshag/garden-graph">garden-graph</a> (MIT)</sub>
+</p>
+
+
 ## 🛠️ Tech Stack
 
 ### Languages
