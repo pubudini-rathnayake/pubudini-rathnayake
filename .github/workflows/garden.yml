@@ -1,0 +1,49 @@
+name: Update garden
+
+on:
+  schedule:
+    # Two daily refreshes help catch GitHub's best-effort scheduled runs.
+    - cron: "17 5 * * *"
+    - cron: "47 17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: garden
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch contributions and render the garden
+        working-directory: garden
+        env:
+          GARDEN_CLIMATE: monsoon
+          GARDEN_LANG: en
+          # Uses the built-in token for public contributions.
+          # Optional GH_STATS_TOKEN (read:user) can include private activity.
+          GITHUB_TOKEN: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          python fetch.py
+          python render.py
+
+      - name: Commit garden updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add garden/data garden/assets
+          if git diff --cached --quiet; then
+            echo "The garden is unchanged; nothing to commit."
+            exit 0
+          fi
+          git commit --quiet --message "chore: update contribution garden"
+          git push
