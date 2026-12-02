@@ -132,6 +132,7 @@ I enjoy taking an idea from a problem statement to a working prototype, then imp
 - 📧 Email: [pubudinithamali@gmail.com](mailto:pubudinithamali@gmail.com)
 - 🌐 GitHub: [@pubudini-rathnayake](https://github.com/pubudini-rathnayake)
 - 🔬 ResearchGate: [Pubudini Rathnayake](https://www.researchgate.net/profile/Pubudini-Rathnayake)
+- 🐍 Kaggle: [@pubudinirathnayake](https://www.kaggle.com/pubudinirathnayake)
 
 <p align="center">
   <i>Learning consistently. Building thoughtfully. Improving one commit at a time. 🌱</i>
