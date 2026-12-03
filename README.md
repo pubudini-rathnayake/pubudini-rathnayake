@@ -3,6 +3,10 @@
   Keep this file in the repository with the same name as your GitHub username.
 -->
 
+<p align="center">
+  <img src="assets/profile-banner.jpg" width="100%" alt="Pixel-art technology banner representing my interests in artificial intelligence, natural language processing, and retrieval-augmented generation" />
+</p>
+
 <h1 align="center">Hi, I'm Pubudini 👋</h1>
 
 <p align="center">
