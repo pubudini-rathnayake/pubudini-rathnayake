@@ -4,7 +4,9 @@
 -->
 
 <p align="center">
-  <img src="pond/koi-pond.gif" width="112" alt="A looping pixel-art koi swimming in a quiet indigo pond, symbolizing learning and growth" />
+  <a href="https://github.com/pubudini-rathnayake/portfolio" title="Explore my portfolio">
+    <img src="pond/koi-pond.gif" width="112" alt="A looping pixel-art koi swimming in a quiet indigo pond; click to explore my portfolio" />
+  </a>
 </p>
 
 <h1 align="center">Hi, I'm Pubudini 👋</h1>
