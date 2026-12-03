@@ -3,6 +3,10 @@
   Keep this file in the repository with the same name as your GitHub username.
 -->
 
+<p align="center">
+  <img src="pond/koi-pond.gif" width="112" alt="A looping pixel-art koi swimming in a quiet indigo pond, symbolizing learning and growth" />
+</p>
+
 <h1 align="center">Hi, I'm Pubudini 👋</h1>
 
 <p align="center">
