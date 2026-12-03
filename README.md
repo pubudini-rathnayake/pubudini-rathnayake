@@ -4,21 +4,13 @@
 -->
 
 <p align="center">
-  <img src="assets/profile-banner.jpg" width="100%" alt="Pixel-art technology banner representing my interests in artificial intelligence, natural language processing, and retrieval-augmented generation" />
+  <img src="assets/profile-banner.svg" width="100%" alt="Pubudini Rathnayake, AI Undergraduate at SLIIT, focused on AI and machine learning, NLP, and RAG; the diagram illustrates a document-to-retrieval-to-answer workflow" />
 </p>
 
 <h1 align="center">Hi, I'm Pubudini 👋</h1>
 
 <p align="center">
-  <strong>AI Undergraduate at SLIIT · Aspiring AI/ML Engineer · NLP Enthusiast</strong>
-</p>
-
-<p align="center">
-  Building practical intelligent systems at the intersection of <strong>Artificial Intelligence, Natural Language Processing, and Software Engineering</strong>.
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=22&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=800&lines=Exploring+Artificial+Intelligence;Building+with+RAG+%26+Generative+AI;Interested+in+Sinhala+%2B+English+NLP;Turning+ideas+into+working+software" alt="A rotating introduction to my interests" />
+  I enjoy learning by building, testing, and refining practical software.
 </p>
 
 <p align="center">
@@ -37,7 +29,7 @@
 
 ## 👩‍💻 About Me
 
-I'm an ICT undergraduate specializing in Artificial Intelligence at **SLIIT**, interested in developing useful, responsible, and human-centered technology.
+I'm interested in developing useful, responsible, and human-centered technology, and learning through practical experimentation.
 
 My current learning and building interests include:
 
