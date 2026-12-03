@@ -3,12 +3,6 @@
   Keep this file in the repository with the same name as your GitHub username.
 -->
 
-<p align="center">
-  <a href="https://github.com/pubudini-rathnayake/portfolio" title="Explore my portfolio">
-    <img src="pond/koi-pond.gif" width="112" alt="A looping pixel-art koi swimming in a quiet indigo pond; click to explore my portfolio" />
-  </a>
-</p>
-
 <h1 align="center">Hi, I'm Pubudini 👋</h1>
 
 <p align="center">
@@ -127,7 +121,11 @@ I enjoy taking an idea from a problem statement to a working prototype, then imp
 </p>
 
 <p align="center">
-  <sub>My coding activity, growing into a garden 🌿 · Art generated with <a href="https://github.com/Shagshag/garden-graph">garden-graph</a> (MIT)</sub>
+  <img src="pond/koi-pond.gif" width="112" alt="A small pixel-art koi pond beside my GitHub contribution garden" />
+</p>
+
+<p align="center">
+  <sub>A little koi pond beside my growing contribution garden 🐟🌿 · Art generated with <a href="https://github.com/Shagshag/garden-graph">garden-graph</a> (MIT)</sub>
 </p>
 
 ---
