@@ -3,10 +3,6 @@
   Keep this file in the repository with the same name as your GitHub username.
 -->
 
-<p align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Tokyo Night inspired koi banner with a luminous koi swimming beneath a moon" />
-</p>
-
 <h1 align="center">Hi, I'm Pubudini 👋</h1>
 
 <p align="center">
