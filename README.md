@@ -3,6 +3,10 @@
   Keep this file in the repository with the same name as your GitHub username.
 -->
 
+<p align="center">
+  <img src="assets/profile-banner.svg" width="100%" alt="Tokyo Night inspired koi banner with a luminous koi swimming beneath a moon" />
+</p>
+
 <h1 align="center">Hi, I'm Pubudini 👋</h1>
 
 <p align="center">
@@ -118,14 +122,6 @@ I enjoy taking an idea from a problem statement to a working prototype, then imp
     <source media="(prefers-color-scheme: dark)" srcset="garden/assets/garden-year-dark.svg">
     <img src="garden/assets/garden-year-light.svg" width="100%" alt="My animated GitHub contribution garden, following Sri Lanka's monsoon seasons">
   </picture>
-</p>
-
-<p align="center">
-  <img src="pond/koi-pond.gif" width="112" alt="A small pixel-art koi pond beside my GitHub contribution garden" />
-</p>
-
-<p align="center">
-  <sub>A little koi pond beside my growing contribution garden 🐟🌿 · Art generated with <a href="https://github.com/Shagshag/garden-graph">garden-graph</a> (MIT)</sub>
 </p>
 
 ---
