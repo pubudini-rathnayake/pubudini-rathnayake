@@ -58,35 +58,22 @@ I enjoy taking an idea from a problem statement to a working prototype, then imp
   </a>
 </p>
 
-## 🛠️ Technologies I Work With
+## 🛠️ Skills & Technologies
 
-**Languages**
+A focused overview of the tools I use across AI projects, full-stack development, and industry experience.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,typescript,c,html,css" alt="Python, Java, JavaScript, TypeScript, C, HTML and CSS" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,react,nodejs,aws,fastapi,git&perline=7" alt="Python, TypeScript, React, Node.js, AWS, FastAPI and Git" />
 </p>
 
-**Frameworks & Development**
+**Internship focus (Sri Lanka Telecom):** AI-agent workflows · Node.js/TypeScript APIs · React dashboards · AWS S3 · DynamoDB · Cognito · LocalStack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,fastapi,flask,react,nextjs,nodejs,tailwind" alt="Spring, FastAPI, Flask, React, Next.js, Node.js and Tailwind CSS" />
-</p>
-
-**AI, Data & Databases**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,mysql,postgres,mongodb" alt="TensorFlow, MySQL, PostgreSQL and MongoDB" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=chainlink&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/ChromaDB-Vector%20Database-5B4BDB?style=flat" alt="ChromaDB" />
-  <img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-</p>
-
-**Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode,idea,netlify" alt="Git, GitHub, Postman, Figma, VS Code, IntelliJ IDEA and Netlify" />
-</p>
+- **AI, ML & NLP:** AI agents · RAG · LangChain · ChromaDB · Google Gemini · scikit-learn · TensorFlow · NLP
+- **Backend & APIs:** Node.js · Express.js · FastAPI · Flask · Spring Boot · REST APIs · JWT
+- **Cloud & databases:** AWS S3 · Amazon DynamoDB · Amazon Cognito · LocalStack · MySQL · PostgreSQL · MongoDB
+- **Frontend:** React · Next.js · Tailwind CSS · HTML · CSS
+- **Programming languages:** Python · TypeScript · JavaScript · Java · C
+- **Developer tools:** Git · GitHub · Postman · VS Code · IntelliJ IDEA · Figma · Netlify
 
 ## 📊 GitHub Activity
 
