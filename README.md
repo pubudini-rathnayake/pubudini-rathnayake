@@ -66,8 +66,7 @@ A focused overview of the tools I use across AI projects, full-stack development
   <img src="https://skillicons.dev/icons?i=python,ts,react,nodejs,aws,fastapi,git&perline=7" alt="Python, TypeScript, React, Node.js, AWS, FastAPI and Git" />
 </p>
 
-**Internship focus (Sri Lanka Telecom):** AI-agent workflows · Node.js/TypeScript APIs · React dashboards · AWS S3 · DynamoDB · Cognito · LocalStack
-
+- **Industry Experience:** AI-agent workflows · Node.js/TypeScript APIs · React dashboards · AWS S3 · DynamoDB · Cognito · LocalStack
 - **AI, ML & NLP:** AI agents · RAG · LangChain · ChromaDB · Google Gemini · scikit-learn · TensorFlow · NLP
 - **Backend & APIs:** Node.js · Express.js · FastAPI · Flask · Spring Boot · REST APIs · JWT
 - **Cloud & databases:** AWS S3 · Amazon DynamoDB · Amazon Cognito · LocalStack · MySQL · PostgreSQL · MongoDB
